@@ -1,0 +1,16 @@
+{
+  "player.information.not_thirsty": "不渴",
+  "player.information.a_little_thirsty": "有点渴",
+  "player.information.very_thirsty": "非常渴",
+  "player.information.light": "轻",
+  "player.information.a_little_heavy": "有点重",
+  "player.information.overweight": "超重",
+  "message.drink.sea": "§4 水太咸了",
+  "player.disease.ok": "感觉良好",
+  "player.part.head":"头:",
+  "player.part.body":"身体:",
+  "player.part.la": "左臂:",
+  "player.part.ra":"右臂:",
+  "player.part.ll": "左腿:",
+  "player.part.rl":"右腿:"
+}

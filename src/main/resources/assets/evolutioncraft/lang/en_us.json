@@ -1,0 +1,17 @@
+{
+  "player.information.not_thirsty": "Not thirsty",
+  "player.information.a_little_thirsty": "A little thirsty",
+  "player.information.very_thirsty": "Very thirsty",
+  "player.information.light": "Light",
+  "player.information.a_little_heavy": "A little heavy",
+  "player.information.overweight": "Overweight",
+  "message.drink.sea": "§4 The water is too salty",
+  "player.disease.ok": "Feeling good",
+  "player.part.head":"Head:",
+  "player.part.body":"Body:",
+  "player.part.la": "LeftArm:",
+  "player.part.ra":"RightArm:",
+  "player.part.ll": "LeftLeg:",
+  "player.part.rl":"RightLeg:"
+
+}
